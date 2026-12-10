@@ -97,6 +97,7 @@ const Herosection = () => {
     { name: "EXPERIENCE", id: "experience" },
     { name: "CONTACT", id: "contact" },
   ];
+  
 
   return (
     <div className="min-h-screen relative overflow-hidden">
