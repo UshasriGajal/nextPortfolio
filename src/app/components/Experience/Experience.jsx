@@ -8,14 +8,21 @@ const Experience = () => {
   const experiences = [
     {
       id: 1,
-      company: 'Megaleap.ai',
-      role: 'Frontend Developer',
-      period: 'November 2024–Present',
-      description: 'Built end-to-end frontend modules for an enterprise ERP platform using Next.js, React, Redux Toolkit, Tailwind CSS, and integrated secure JWT-based authentication, role-based routing, and microservice API communication.Collaborated closely with backend and design teams, improving user experience, system security, and data workflows. Collaborating with backend developers and designers to implement interactive user interfaces.'
+      company: 'CDS Groups',
+      role: 'MERN Stack Developer',
+      period: 'Apr 2026 – Present',
+      description: 'Working as a MERN Stack Developer on a polished Leave Management System for employees and administrators. Built the React.js interface, Node.js and Express APIs, MongoDB data models, JWT-based authentication, role-based access control, leave approval workflows, and responsive dashboards.'
     },
     {
       id: 2,
-      company: 'OASIS INFOBYTE ',
+      company: 'Megaleap.ai',
+      role: 'Frontend Developer',
+      period: 'Nov 2024 – Mar 2026',
+      description: 'Built end-to-end frontend modules for an enterprise ERP platform using Next.js, React.js, Redux Toolkit, Tailwind CSS, and responsive UI practices. Integrated JWT-based authentication, role-based routing, REST APIs, and microservice communication while collaborating with backend and design teams to improve security, usability, and data workflows.'
+    },
+    {
+      id: 3,
+      company: 'OASIS INFOBYTE',
       role: 'Internship',
       period: '2023',
       description: 'Developed responsive websites and interactive web applications including a Temperature Converter and portfolio site. Implemented clean UI design, real-time conversion logic, and followed best practices in version control, responsive design, and deployment workflows using HTML, CSS, JavaScript, and Git.'

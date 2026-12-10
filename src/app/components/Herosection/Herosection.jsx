@@ -92,7 +92,7 @@ const Herosection = () => {
     {
       name: "RESUME",
       external: true,
-      link: "https://drive.google.com/file/d/1mMHLzcxPSMrptPZAFG9tPHp7rTWtqi-5/view?usp=sharing",
+      link: "https://drive.google.com/file/d/1TPh3YlbSzdeL-1SSrDmlNOHlopCqNuf2/view?usp=sharing",
     },
     { name: "EXPERIENCE", id: "experience" },
     { name: "CONTACT", id: "contact" },
