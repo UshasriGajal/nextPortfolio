@@ -11,7 +11,16 @@ const Experience = () => {
       company: 'CDS Groups',
       role: 'MERN Stack Developer',
       period: 'Apr 2026 – Present',
-      description: 'Working as a MERN Stack Developer on a polished Leave Management System for employees and administrators. Built the React.js interface, Node.js and Express APIs, MongoDB data models, JWT-based authentication, role-based access control, leave approval workflows, and responsive dashboards.'
+      project: 'Guardian Groups — Insurance Policy Management Platform',
+      highlights: [
+        'Developed a full-stack insurance policy management platform using React.js, Node.js, Express.js, MongoDB, and Material UI, supporting 10 insurance policies.',
+        'Implemented JWT-based authentication and Role-Based Access Control (RBAC) with role-based login and role-specific dashboards and secure route protection.',
+        'Built territory-based policy handling so policies are configured, offered, and managed according to territory rules.',
+        'Designed and implemented Straight-Through Processing (STP) and Non-STP workflows, enabling eligible policy requests to be processed automatically while others are routed for manual review.',
+        'Developed an automated email-based communication feature to create and send policy-related emails to customers and stakeholders.',
+        'Built reusable React components and RESTful APIs for CRUD operations, integrating the frontend with Node.js and Express.js.'
+      ],
+      keyResult: 'Delivered a scalable, role-driven insurance policy platform covering 10 policies with territory-based rules, automated STP/Non-STP processing, and email generation.'
     },
     {
       id: 2,
@@ -110,6 +119,11 @@ const Experience = () => {
                     <p className="text-lg" style={{ color: '#ABD1C6' }}>
                       {exp.role}
                     </p>
+                    {exp.project && (
+                      <p className="text-lg font-semibold mt-1" style={{ color: '#E8E4E6' }}>
+                        {exp.project}
+                      </p>
+                    )}
                   </div>
                   
                   <div 
@@ -147,16 +161,30 @@ const Experience = () => {
                 <div 
                   className="overflow-hidden transition-all duration-500"
                   style={{
-                    maxHeight: hoveredIndex === index ? '200px' : '0',
+                    maxHeight: hoveredIndex === index ? '460px' : '0',
                     opacity: hoveredIndex === index ? 1 : 0
                   }}
                 >
-                  <p 
-                    className="text-base leading-relaxed"
-                    style={{ color: '#ABD1C6' }}
-                  >
-                    {exp.description}
-                  </p>
+                  {exp.highlights ? (
+                    <>
+                      <ul className="space-y-2 list-disc pl-5 text-base leading-relaxed" style={{ color: '#ABD1C6' }}>
+                        {exp.highlights.map((highlight) => (
+                          <li key={highlight}>{highlight}</li>
+                        ))}
+                      </ul>
+                      <p className="text-base leading-relaxed mt-4" style={{ color: '#F9BC60' }}>
+                        <strong>Key Result:</strong>{' '}
+                        <span className="italic" style={{ color: '#E8E4E6' }}>{exp.keyResult}</span>
+                      </p>
+                    </>
+                  ) : (
+                    <p 
+                      className="text-base leading-relaxed"
+                      style={{ color: '#ABD1C6' }}
+                    >
+                      {exp.description}
+                    </p>
+                  )}
                 </div>
 
                 {/* Decorative Corner Elements */}
